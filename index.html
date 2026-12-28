@@ -14,4 +14,4 @@ else h='<h3>Dashboard quản lý</h3><p>Doanh thu 12.500.000đ · Lời 4.300.00
 document.getElementById('body').innerHTML=h;document.getElementById('cart').textContent='🛒 '+cart.length}
 function login(){const u=document.getElementById('u').value,p=document.getElementById('p').value,p2=!registered?document.getElementById('p2').value:p;if(!/^0\d{9}$/.test(u))return show('User phải 10 số');if(p!==p2)return show('Password chưa khớp');registered=true;logged=true;show('Thành công');render()}
 render();
-</script></body></html>
+</script><script>(function(){var el=document.getElementById('updown'),drag=false,sy=0,st=0,moved=false;el.style.touchAction='none';el.addEventListener('pointerdown',function(e){drag=true;moved=false;sy=e.clientY;st=el.offsetTop;el.setPointerCapture(e.pointerId)});el.addEventListener('pointermove',function(e){if(!drag)return;var d=e.clientY-sy;if(Math.abs(d)>6)moved=true;el.style.top=Math.max(70,Math.min(window.innerHeight-120,st+d))+'px'});el.addEventListener('pointerup',function(){drag=false});el.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false}},true)})();</script></body></html>
